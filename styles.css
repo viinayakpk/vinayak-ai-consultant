@@ -488,23 +488,6 @@ a {
   transform: scale(1.12);
   transform-origin: 50% 30%;
 }
-.portrait-card {
-  position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 14px 16px;
-  border-radius: var(--r-md);
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  font-size: 15px;
-  line-height: 1.35;
-  color: var(--ink);
-}
 
 .stats {
   display: grid;
