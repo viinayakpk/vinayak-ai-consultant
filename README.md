@@ -10,7 +10,7 @@ Landing page for my AI consulting work: multi-agent systems, RAG pipelines and L
 - **Hero** with title, positioning and contact actions
 - **Services**: agentic workflows, RAG, LLM automation for operations, evaluation and model selection, responsible AI and compliance
 - **Approach**: route → ground → verify → improve
-- **Experience**: Monidor Oy, Fricke und Mallah, TU Chemnitz, Hof University, bachelor's thesis
+- **Experience**: Revel Robotics, Monidor Oy, Fricke und Mallah, TU Chemnitz, Hof University, bachelor's thesis
 - **Selected work, toolkit, education and languages**
 - **Contact**: email, LinkedIn, GitHub and a CV download
 
