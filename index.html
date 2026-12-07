@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vinayak Paroonon Kooloth · AI Consultant</title>
+    <meta
+      name="description"
+      content="Vinayak Paroonon Kooloth is an AI consultant who designs and ships multi-agent systems, RAG pipelines and LLM automation for teams across the EU. Based in Oulu, Finland."
+    />
+    <meta name="theme-color" content="#eeede6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vinayak Paroonon Kooloth · AI Consultant" />
+    <meta
+      property="og:description"
+      content="Multi-agent systems, RAG pipelines and LLM automation that hold up in production."
+    />
+    <meta property="og:image" content="https://viinayakpk.github.io/vinayak-ai-consultant/assets/vinayak.jpg" />
+    <meta property="og:url" content="https://viinayakpk.github.io/vinayak-ai-consultant/" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preload" href="assets/fonts/hedvig-brand-serif-variable-preload.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/hedvig-brand-sans-regular-preload.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script>document.documentElement.classList.add("js");</script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vinayak Paroonon Kooloth",
+        "jobTitle": "AI Consultant",
+        "address": { "@type": "PostalAddress", "addressLocality": "Oulu", "addressCountry": "FI" },
+        "sameAs": [
+          "https://www.linkedin.com/in/vinayakparoononkooloth/",
+          "https://github.com/viinayakpk"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#top" aria-label="Vinayak Kooloth, home">
+          <span class="wordmark-mark" aria-hidden="true">VK</span>
+          <span class="wordmark-name">Vinayak Kooloth</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-menu-toggle
+        >
+          <span class="sr-only">Menu</span>
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Primary" data-nav>
+          <a href="#services">Services</a>
+          <a href="#approach">Approach</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a class="nav-cta-mobile" href="#contact">Get in touch</a>
+        </nav>
+
+        <a class="btn btn-small btn-ink header-cta" href="#contact">Get in touch</a>
+
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ───────────────────────── Hero ───────────────────────── -->
+      <section class="hero" id="top">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>AI Consultant · Oulu, Finland<span class="eyebrow-extra"> · Working across the EU</span></span>
+            </p>
+            <h1 class="display hero-title">
+              AI systems that <em>hold&nbsp;up</em> <span class="nowrap">in production.</span>
+            </h1>
+            <p class="lede">
+              I'm Vinayak. I design and ship multi-agent systems, retrieval pipelines and LLM
+              automation for teams that need answers they can trust, including in regulated
+              settings like healthcare.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="mailto:vinayakparoononkooloth@gmail.com?subject=AI%20consulting%20enquiry">
+                Start a conversation
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a
+                class="btn btn-ghost"
+                href="https://www.linkedin.com/in/vinayakparoononkooloth/"
+                target="_blank"
+                rel="noopener"
+              >
+                LinkedIn
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <figure class="portrait">
+            <img
+              src="assets/vinayak.jpg"
+              width="800"
+              height="800"
+              alt="Portrait of Vinayak Paroonon Kooloth in a black t-shirt, arms crossed, smiling"
+              fetchpriority="high"
+            />
+            <figcaption class="portrait-card">
+              <span class="mono-label">Currently</span>
+              <span>AI &amp; Full-Stack Engineer, Monidor Oy</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="wrap">
+          <ul class="stats" aria-label="Results">
+            <li>
+              <span class="stat-value">60%+</span>
+              <span class="stat-label">less manual effort on email triage and knowledge search, via a RAG pipeline</span>
+            </li>
+            <li>
+              <span class="stat-value">1–3s</span>
+              <span class="stat-label">clinician answers from a multilingual RAG assistant</span>
+            </li>
+            <li>
+              <span class="stat-value">4+</span>
+              <span class="stat-label">languages handled by a fine-tuned intent router</span>
+            </li>
+            <li>
+              <span class="stat-value">94.5%</span>
+              <span class="stat-label">test accuracy on a hybrid CNN–LSTM vision model</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Services ───────────────────────── -->
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="mono-label">01 — Services</p>
+            <h2 class="display section-title" id="services-title">Where I can help</h2>
+            <p class="section-intro">
+              Engagements range from a two-week assessment to building and handing over a production
+              system. Either way you get working software, written-down decisions, and a team that
+              can run it without me.
+            </p>
+          </div>
+
+          <ol class="services">
+            <li class="service reveal">
+              <span class="service-num">01</span>
+              <div>
+                <h3>Agentic workflows &amp; multi-agent systems</h3>
+                <p>
+                  Planners, routers, tool-using agents and critics, orchestrated with LangGraph or
+                  plain code, and scoped so each agent has one job and the permissions it needs.
+                </p>
+              </div>
+            </li>
+            <li class="service reveal">
+              <span class="service-num">02</span>
+              <div>
+                <h3>RAG &amp; knowledge retrieval</h3>
+                <p>
+                  Standard, temporal, multi-hop and hybrid dense–sparse retrieval, routed per query
+                  type, because benchmarking on clinical questions showed no single strategy wins
+                  everywhere.
+                </p>
+              </div>
+            </li>
+            <li class="service reveal">
+              <span class="service-num">03</span>
+              <div>
+                <h3>LLM automation for operations</h3>
+                <p>
+                  Agents that work with your CRM, ERP, inbox and docs to triage email, support
+                  reporting and answer internal questions. One pipeline like this cut manual
+                  email-processing effort by over 60%.
+                </p>
+              </div>
+            </li>
+            <li class="service reveal">
+              <span class="service-num">04</span>
+              <div>
+                <h3>Evaluation &amp; model selection</h3>
+                <p>
+                  Benchmarks on your own data, like the Mistral-7B vs Llama 3 comparison I ran for
+                  reporting and multilingual summarisation, plus RAGAS and LangSmith eval suites and
+                  a recommendation management can act on.
+                </p>
+              </div>
+            </li>
+            <li class="service reveal">
+              <span class="service-num">05</span>
+              <div>
+                <h3>Responsible AI &amp; compliance</h3>
+                <p>
+                  EU AI Act risk classification, GDPR data minimisation and audit logging, built into
+                  the system from the start, as I've done for a high-risk medical product.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Approach ───────────────────────── -->
+      <section class="section section-tint" id="approach" aria-labelledby="approach-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="mono-label">02 — Approach</p>
+            <h2 class="display section-title" id="approach-title">How I build</h2>
+            <p class="section-intro">
+              Four habits I carry across clinical, enterprise and research builds.
+            </p>
+          </div>
+
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step-tag">Route</span>
+              <h3>Read intent before spending compute</h3>
+              <p>
+                A fine-tuned classifier decides the path, so a simple lookup never pays for a full
+                agent swarm and a hard question never gets a shallow answer.
+              </p>
+            </li>
+            <li class="step reveal">
+              <span class="step-tag">Ground</span>
+              <h3>Anchor every answer to real data</h3>
+              <p>
+                Hybrid dense–sparse search over the systems of record: patient history, CRM, ERP and
+                documentation. Retrieval is easy; deciding what deserves the context window is the
+                actual job.
+              </p>
+            </li>
+            <li class="step reveal">
+              <span class="step-tag">Verify</span>
+              <h3>Check before it ships</h3>
+              <p>
+                A critic agent reviews drafts, automated tests score factuality and relevance, and
+                human review catches what the metrics miss.
+              </p>
+            </li>
+            <li class="step reveal">
+              <span class="step-tag">Improve</span>
+              <h3>Close the loop</h3>
+              <p>
+                Retrieval evaluations feed back into the routing agent, so the system adapts which
+                strategy it picks for each kind of question over time.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Experience ───────────────────────── -->
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="mono-label">03 — Experience</p>
+            <h2 class="display section-title" id="experience-title">Where I've done it</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="job reveal">
+              <div class="job-meta">
+                <span class="job-dates">Jan 2026 — Present</span>
+                <span class="job-place">Oulu, Finland</span>
+              </div>
+              <div class="job-body">
+                <h3 class="job-role">AI &amp; Full-Stack Engineer, Medical Systems</h3>
+                <p class="job-company">Monidor Oy</p>
+                <ul class="job-points">
+                  <li>
+                    Architected a multi-agent clinical assistant: a fine-tuned XLM-RoBERTa intent
+                    parser (4+ languages), adaptive RAG over patient history and an LLM synthesis
+                    layer, answering clinicians in 1–3 seconds.
+                  </li>
+                  <li>
+                    Designed an agentic dispatcher that routes each query to standard, temporal,
+                    multi-hop or hybrid dense–sparse retrieval, after benchmarking showed the best
+                    strategy varies by clinical query type.
+                  </li>
+                  <li>
+                    Fed retrieval evaluations back into the routing agent so behaviour improves over
+                    time.
+                  </li>
+                  <li>
+                    Built a Node.js and PostgreSQL vitals-reporting backend for SpO2, EtCO2 and
+                    capnography waveforms, with robust handling of missing readings, device errors
+                    and slow queries; refactored the legacy backend and schemas to match.
+                  </li>
+                  <li>
+                    Drove EU AI Act, GDPR and MDR compliance: audit-logging pipelines,
+                    data-minimisation at ingestion and AI risk classification for a high-risk
+                    medical system.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Stack">
+                  <li>XLM-RoBERTa</li><li>Adaptive RAG</li><li>Node.js</li><li>PostgreSQL</li><li>EU AI Act</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job reveal">
+              <div class="job-meta">
+                <span class="job-dates">Jun 2025 — Sep 2025</span>
+                <span class="job-place">Peine, Germany</span>
+              </div>
+              <div class="job-body">
+                <h3 class="job-role">Working Student, AI Agent Development</h3>
+                <p class="job-company">Fricke und Mallah Microwave Technology GmbH</p>
+                <ul class="job-points">
+                  <li>
+                    Led development of a LangChain and Mistral-7B internal assistant that uses CRM
+                    lookup, ERP search and documentation retrieval as agent tools to streamline
+                    documentation and reporting.
+                  </li>
+                  <li>
+                    Implemented a FAISS-powered RAG pipeline for email triage and knowledge search,
+                    cutting manual processing effort by over 60% and speeding up project follow-ups.
+                  </li>
+                  <li>
+                    Built preprocessing pipelines to clean, chunk, tag and vectorise CRM, ERP and
+                    email data for sentence-transformer embeddings.
+                  </li>
+                  <li>
+                    Iterated system and user prompts for multilingual queries, guided by human review
+                    and automated factuality and relevance tests.
+                  </li>
+                  <li>
+                    Benchmarked Mistral-7B against Llama 3 for reporting, multilingual summarisation
+                    and knowledge extraction, and presented recommendations to management.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Stack">
+                  <li>LangChain</li><li>Mistral-7B</li><li>Llama 3</li><li>FAISS</li><li>Sentence Transformers</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job reveal">
+              <div class="job-meta">
+                <span class="job-dates">Mar 2025 — Oct 2025</span>
+                <span class="job-place">Chemnitz, Germany</span>
+              </div>
+              <div class="job-body">
+                <h3 class="job-role">Student Assistant, Surgical Robotics Simulation</h3>
+                <p class="job-company">Technische Universität Chemnitz</p>
+                <ul class="job-points">
+                  <li>
+                    Built gesture-based surgical lamp and robot control with ROS2, MediaPipe, OpenCV
+                    and Gazebo: a full sense–decide–act loop for human–robot collaboration.
+                  </li>
+                  <li>
+                    Prototyped a multi-joint robotic arm in Unity and RViz for an EU-funded research
+                    project, reusable across labs.
+                  </li>
+                  <li>
+                    Authored reproducible simulation setups and supported data sharing and experiment
+                    replication across labs and clinical partners.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Stack">
+                  <li>ROS2</li><li>MediaPipe</li><li>OpenCV</li><li>Gazebo</li><li>Unity</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job reveal">
+              <div class="job-meta">
+                <span class="job-dates">Oct 2024 — Mar 2025</span>
+                <span class="job-place">Hof, Germany</span>
+              </div>
+              <div class="job-body">
+                <h3 class="job-role">Student Researcher, Applied Machine Learning</h3>
+                <p class="job-company">Hof University of Applied Sciences</p>
+                <ul class="job-points">
+                  <li>
+                    Developed an explainable phishing-detection pipeline with DistilBERT and SHAP
+                    that surfaces why a message was flagged, ready for security tooling.
+                  </li>
+                  <li>
+                    Deployed it as a FastAPI microservice for real-time inference, with MLflow
+                    tracking accuracy, loss and latency across every run.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Stack">
+                  <li>DistilBERT</li><li>SHAP</li><li>FastAPI</li><li>MLflow</li>
+                </ul>
+              </div>
+            </li>
+
+            <li class="job reveal">
+              <div class="job-meta">
+                <span class="job-dates">2023</span>
+                <span class="job-place">India</span>
+              </div>
+              <div class="job-body">
+                <h3 class="job-role">Bachelor's Thesis, Banana Leaf Disease Detection</h3>
+                <p class="job-company">CMS College of Engineering and Technology</p>
+                <ul class="job-points">
+                  <li>
+                    Built a hybrid CNN–LSTM model that reached 94.5% test accuracy on Sigatoka and
+                    Xanthomonas classification, outperforming standalone CNN baselines.
+                  </li>
+                  <li>
+                    Curated and augmented a Mendeley dataset and compared models on precision,
+                    recall and latency across training epochs.
+                  </li>
+                </ul>
+                <ul class="tags" aria-label="Stack">
+                  <li>CNN–LSTM</li><li>PyTorch</li><li>Computer vision</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Work ───────────────────────── -->
+      <section class="section section-tint" id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="mono-label">04 — Selected work</p>
+            <h2 class="display section-title" id="work-title">Things I've built</h2>
+          </div>
+
+          <ul class="projects">
+            <li class="project reveal">
+              <p class="project-kind">Agentic AI · Multi-agent workflow</p>
+              <h3>Evidence-grounded research system</h3>
+              <p>
+                A graph-based workflow of planner, query expansion, multi-source discovery,
+                source-quality scoring, hybrid retrieval, synthesis, critic and eval agents.
+              </p>
+              <ul class="tags"><li>LangGraph</li><li>Hybrid RAG</li><li>RAGAS</li><li>LangSmith</li></ul>
+              <a class="project-link" href="https://github.com/viinayakpk" target="_blank" rel="noopener">
+                More on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </li>
+            <li class="project reveal">
+              <p class="project-kind">Agentic AI · Healthcare</p>
+              <h3>Multi-agent clinical AI system</h3>
+              <p>
+                Intent classification, patient-history retrieval and response generation, with a
+                dispatcher that picks the right retrieval strategy for every clinical question.
+              </p>
+              <ul class="tags"><li>XLM-RoBERTa</li><li>Adaptive RAG</li><li>Node.js</li><li>PostgreSQL</li></ul>
+            </li>
+            <li class="project reveal">
+              <p class="project-kind">Agentic AI · Enterprise</p>
+              <h3>Autonomous internal knowledge agent</h3>
+              <p>
+                A LangChain and Mistral-7B agent that uses CRM, ERP and documentation as tools to
+                automate reporting, follow-ups and knowledge lookup.
+              </p>
+              <ul class="tags"><li>LangChain</li><li>Mistral-7B</li><li>FAISS</li></ul>
+            </li>
+            <li class="project reveal">
+              <p class="project-kind">Research · Security</p>
+              <h3>Explainable phishing detection</h3>
+              <p>
+                DistilBERT with SHAP explanations, served as a FastAPI microservice with full MLflow
+                experiment tracking.
+              </p>
+              <ul class="tags"><li>DistilBERT</li><li>SHAP</li><li>FastAPI</li><li>MLflow</li></ul>
+              <a class="project-link" href="https://github.com/viinayakpk/LLM-Email-Classification-Explainability" target="_blank" rel="noopener">
+                View on GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </li>
+            <li class="project reveal">
+              <p class="project-kind">Research · Physiological data</p>
+              <h3>RAG comparison for numeric vitals</h3>
+              <p>
+                A study of how standard, temporal, multi-hop and hybrid retrieval behave on
+                time-series physiological data rather than prose.
+              </p>
+              <ul class="tags"><li>RAG</li><li>Time series</li><li>Evaluation</li></ul>
+            </li>
+            <li class="project reveal">
+              <p class="project-kind">Robotics · EU research</p>
+              <h3>Surgical robotics simulation</h3>
+              <p>
+                Gesture-driven lamp and robot control plus a multi-joint arm prototype, built for
+                replication across labs and clinical partners.
+              </p>
+              <ul class="tags"><li>ROS2</li><li>MediaPipe</li><li>Gazebo</li><li>Unity</li></ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Toolkit ───────────────────────── -->
+      <section class="section" id="toolkit" aria-labelledby="toolkit-title">
+        <div class="wrap toolkit-grid">
+          <div class="section-head">
+            <p class="mono-label">05 — Toolkit</p>
+            <h2 class="display section-title" id="toolkit-title">What I work with</h2>
+            <dl class="facts">
+              <div>
+                <dt>Education</dt>
+                <dd>MSc Artificial Intelligence &amp; Robotics, Hof University of Applied Sciences</dd>
+                <dd>BE Computer Science &amp; Engineering, CMS College of Engineering and Technology</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>English (C1) · German (B1) · Finnish (A1)</dd>
+              </div>
+            </dl>
+          </div>
+
+          <dl class="skills">
+            <div class="skill-row">
+              <dt>LLM &amp; RAG</dt>
+              <dd>LangChain, LangGraph, LlamaIndex, FAISS, vector databases, hybrid, temporal and multi-hop retrieval, prompt engineering, Mistral, Llama 3, Phi-4</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Evaluation</dt>
+              <dd>RAGAS, LangSmith, LLM-as-judge, human review loops, MLflow</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Machine learning</dt>
+              <dd>PyTorch, TensorFlow, scikit-learn, DistilBERT, XLM-RoBERTa, CNNs, LSTMs, SHAP</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Backend &amp; APIs</dt>
+              <dd>Python, TypeScript, Node.js, FastAPI, PostgreSQL, SQLite, Docker, GitHub Actions</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Cloud &amp; data</dt>
+              <dd>AWS (S3, Lambda, SageMaker), Azure, Power BI, sentence transformers</dd>
+            </div>
+            <div class="skill-row">
+              <dt>Vision &amp; robotics</dt>
+              <dd>OpenCV, MediaPipe, YOLOv7, ROS2, Gazebo, Unity, RViz, behaviour trees</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ───────────────────────── Contact ───────────────────────── -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-inner">
+          <p class="mono-label">06 — Contact</p>
+          <h2 class="display contact-title" id="contact-title">
+            Have a process that should run itself?
+          </h2>
+          <p class="contact-intro">
+            Tell me what you're trying to automate or what your AI system keeps getting wrong. I'll
+            reply within two working days with honest next steps, even if that means you don't need me.
+          </p>
+
+          <a class="contact-email" href="mailto:vinayakparoononkooloth@gmail.com?subject=AI%20consulting%20enquiry">vinayakparoononkooloth@gmail.com</a>
+
+          <div class="contact-actions">
+            <a class="btn btn-accent btn-large" href="mailto:vinayakparoononkooloth@gmail.com?subject=AI%20consulting%20enquiry">
+              Email me
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </a>
+            <button class="btn btn-ghost-light btn-large" type="button" data-copy="vinayakparoononkooloth@gmail.com">
+              <span data-copy-label>Copy email address</span>
+            </button>
+          </div>
+          <p class="copy-status" role="status" aria-live="polite" data-copy-status></p>
+
+          <ul class="contact-links">
+            <li>
+              <a href="https://www.linkedin.com/in/vinayakparoononkooloth/" target="_blank" rel="noopener">
+                <span class="mono-label">LinkedIn</span>
+                <span>in/vinayakparoononkooloth</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/viinayakpk" target="_blank" rel="noopener">
+                <span class="mono-label">GitHub</span>
+                <span>viinayakpk</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="assets/Vinayak-Paroonon-Kooloth-CV.pdf" download>
+                <span class="mono-label">CV</span>
+                <span>Download PDF</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14" /></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>© <span data-year>2026</span> Vinayak Paroonon Kooloth</span>
+        <span>AI Consultant · Oulu, Finland</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
