@@ -2,7 +2,7 @@
 
 Landing page for my AI consulting work: multi-agent systems, RAG pipelines and LLM automation.
 
-**Live:** https://viinayakpk.github.io/vinayak-ai-consultant/
+**Live:** https://vinayakparoononkooloth.com/
 **LinkedIn:** https://www.linkedin.com/in/vinayakparoononkooloth/
 
 ## What's on the page
