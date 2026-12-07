@@ -24,7 +24,7 @@ Plain HTML, CSS and a small vanilla JS file, with no build step. It supports lig
 index.html        page markup
 styles.css        design tokens, layout, responsive rules
 main.js           mobile menu, section highlighting, reveal on scroll, copy-email
-assets/           photo, CV, favicon, fonts
+assets/           photo, CV, favicons, fonts
 ```
 
 Run it locally:
